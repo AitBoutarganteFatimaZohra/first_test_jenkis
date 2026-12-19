@@ -41,7 +41,7 @@ git init
 git add .
 git commit -m "TP Jenkins : pipeline CI/CD Spring Boot + Docker"
 git branch -M main
-git remote add origin https://github.com/VOTRE_PSEUDO/first_test_jenkis.git
+git remote add origin https://github.com/AitBoutarganteFatimaZohra/first_test_jenkis.git
 git push -u origin main
 ```
 
@@ -52,9 +52,9 @@ Le projet Maven se trouve dans le sous-dossier `POV-JAVA`, c'est pourquoi le pip
 Dans le Dashboard, cliquez sur **New Item**, nommez le job `my project`, choisissez **Pipeline** puis OK. Dans la configuration :
 
 1. Ajoutez une description, par exemple « CI/CD Spring Boot + Docker ».
-2. Cochez **GitHub project** et saisissez l'URL de votre dépôt (`https://github.com/VOTRE_PSEUDO/first_test_jenkis/`).
+2. Cochez **GitHub project** et saisissez l'URL de votre dépôt (`https://github.com/AitBoutarganteFatimaZohra/first_test_jenkis/`).
 3. Dans **Build Triggers**, cochez **GitHub hook trigger for GITScm polling**. Cette case n'apparaît qu'après l'installation du plugin de la partie F : si elle manque, revenez la cocher plus tard.
-4. Dans **Pipeline**, choisissez **Pipeline script** et collez le contenu de `pipeline-script-a-coller.groovy`, après avoir remplacé `VOTRE_PSEUDO` par votre identifiant GitHub.
+4. Dans **Pipeline**, choisissez **Pipeline script** et collez le contenu de `pipeline-script-a-coller.groovy`, après avoir remplacé `VOTRE_PSEUDO` par `AitBoutarganteFatimaZohra`.
 
 Enregistrez (capture 04). Vous pouvez aussi choisir **Pipeline script from SCM** avec le `Jenkinsfile` du dépôt : il fait la même chose avec une étape de contrôle de plus.
 
@@ -119,10 +119,47 @@ Si le port 8585 est déjà occupé, changez la partie gauche de `-p 8585:8282` d
 
 ## Rendu
 
-Les captures vont dans `captures/` (liste dans `captures/LISEZ-MOI.txt`). Le modèle de rapport est `RAPPORT.md`. Pour les afficher dans le README ou le rapport :
+Les captures d'écran se déposent dans le dossier `captures/`, avec des noms sans espace ni accent (la liste des noms est dans `captures/LISEZ-MOI.txt`). Le modèle de rapport est `RAPPORT.md`. Chaque capture est ensuite affichée dans la section ci-dessous.
 
-```markdown
-![Stage View](captures/Screenshot 2026-12-19 105220.png)
-```
+## Preuves d'exécution
 
+### Stage View du pipeline
 
+Résultat du build manuel : les étapes Git Clone, Build, Create Docker Image et Run.
+
+![Stage View](captures/05_build_manuel_stageview.png)
+
+<!--
+Au fur et à mesure que vous ajoutez les captures dans captures/, copiez le bloc voulu
+au-dessus de ce commentaire, hors de celui-ci. Les images s'afficheront.
+
+### Tableau de bord Jenkins
+![Dashboard Jenkins](captures/01_jenkins_dashboard.png)
+
+### Maven configuré dans Jenkins
+![Outil Maven](captures/02_maven_tool.png)
+
+### Build local
+![mvn clean install](captures/03_mvn_install_local.png)
+
+### Configuration du job
+![Configuration du job](captures/04_pipeline_config.png)
+
+### Application sur le port 8585
+![Application](captures/06_app_8585.png)
+
+### Tunnel ngrok
+![ngrok](captures/07_ngrok_tunnel.png)
+
+### Webhook GitHub
+![Webhook](captures/08_webhook_github.png)
+
+### Recent Deliveries
+![Recent Deliveries](captures/09_recent_deliveries.png)
+
+### Build déclenché automatiquement
+![Build automatique](captures/10_build_automatique.png)
+
+### Application après modification
+![Application modifiée](captures/11_app_apres_modif.png)
+-->
