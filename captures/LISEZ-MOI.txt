@@ -1,0 +1,13 @@
+Deposer ici vos captures d'ecran (noms suggeres) :
+
+01_jenkins_dashboard.png     -> Dashboard Jenkins apres la configuration initiale
+02_maven_tool.png            -> Manage Jenkins > Tools : installation Maven "maven"
+03_mvn_install_local.png     -> mvn clean install en local (BUILD SUCCESS)
+04_pipeline_config.png       -> configuration du job (GitHub project, trigger, script)
+05_build_manuel_stageview.png-> Stage View apres "Build Now" (4 etapes vertes)
+06_app_8585.png              -> navigateur sur http://localhost:8585
+07_ngrok_tunnel.png          -> terminal ngrok avec l'URL HTTPS (masquer l'authtoken)
+08_webhook_github.png        -> Settings > Webhooks du depot
+09_recent_deliveries.png     -> Recent Deliveries : evenement push avec statut 200
+10_build_automatique.png     -> build declenche automatiquement apres le push (Started by GitHub push)
+11_app_apres_modif.png       -> application affichant le nouveau message
